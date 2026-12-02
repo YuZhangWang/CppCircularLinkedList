@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/49CircularLinkedList` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppCircularLinkedList`](https://github.com/YuZhangWang/CppCircularLinkedList) |
-| 配套博客 | [Circular Linked List](https://yuzhang.wang/project-cpp-circular-linked-list/) |
+| 配套博客 | [Circular Linked List](https://yuzhang.wang/183-cpp-circular-linked-list/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ LinkedList::LinkedList()  // 创建一个空的单循环链表
 
 ## 相关文章
 
-- 博客文章：[Circular Linked List](https://yuzhang.wang/project-cpp-circular-linked-list/)
+- 博客文章：[Circular Linked List](https://yuzhang.wang/183-cpp-circular-linked-list/)
 - GitHub 仓库：[CppCircularLinkedList](https://github.com/YuZhangWang/CppCircularLinkedList)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
